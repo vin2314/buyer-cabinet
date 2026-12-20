@@ -66,7 +66,7 @@ HTTPS — через `certbot --nginx -d cabinet.example.ru`.
 
 ### GitHub Pages
 
-В репозитории есть workflow `.github/workflows/deploy.yml`: при пуше в `main` он собирает проект и выкладывает `dist/` на Pages. В настройках репозитория нужно один раз выбрать Settings → Pages → Source: GitHub Actions. Адрес будет вида `https://<user>.github.io/<repo>/` — из-за относительного `base` всё, включая PDF, открывается и там.
+В репозитории есть workflow `.github/workflows/deploy.yml`: он запускается только вручную (Actions → Deploy to GitHub Pages → Run workflow), собирает проект и выкладывает `dist/` на Pages. В этом репозитории GitHub Pages отключён — живое демо на `https://cabinet.vestra.team/`. Если Pages всё же включать: Settings → Pages → Source: GitHub Actions; адрес будет вида `https://<user>.github.io/<repo>/` — из-за относительного `base` всё, включая PDF, открывается и там.
 
 ## Почему такой стек
 
